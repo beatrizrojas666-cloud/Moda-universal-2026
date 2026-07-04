@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MODA UNIVERSAL</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    margin: 0;
+    padding: 20px;
+}
+.container {
+    max-width: 1000px;
+    margin: auto;
+}
+.box {
+    padding: 25px;
+    margin: 20px 0;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+.center {
+    background: red;
+    color: black;
+    text-align: center;
+    font-size: 2.5em;
+    font-weight: bold;
+    animation: bounce 2s infinite;
+}
+@keyframes bounce {
+    0%,20%,50%,80%,100% {transform: translateY(0);}
+    40% {transform: translateY(-20px);}
+    60% {transform: translateY(-10px);}
+}
+.slide-right {
+    background: white;
+    color: green;
+    font-size: 1.5em;
+    overflow: hidden;
+}
+.slide-right span {
+    display: inline-block;
+    animation: right 5s infinite alternate;
+}
+@keyframes right {
+    from {transform: translateX(0);}
+    to {transform: translateX(150px);}
+}
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+.up-red {
+    background: gray;
+    color: red;
+}
+.up-yellow {
+    background: #fff8b0;
+    color: black;
+}
+.up-red p, .up-yellow p {
+    animation: up 3s infinite alternate;
+}
+@keyframes up {
+    from {transform: translateY(20px);}
+    to {transform: translateY(-20px);}
+}
+.green {
+    background: #b8f5b8;
+    color: orange;
+    font-size: 1.3em;
+}
+.goodbye {
+    background: #222;
+    color: white;
+    text-align: center;
+}
+.button {
+    display: inline-block;
+    background: #25D366;
+    color: white;
+    text-decoration: none;
+    padding: 15px 25px;
+    border-radius: 10px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+</style>
+</head>
+<body>
+<div class="container">
+    <div class="box center">
+        BIENVENIDOS AL MUNDO DE LAS MODAS<br>
+        <small>MODA UNIVERSAL</small>
+    </div>
+
+    <div class="box slide-right">
+        <span>¿Qué te gustaría ver de moda?</span>
+    </div>
+
+    <div class="grid">
+        <div class="box green">
+            Tengo para usted las mejores marcas y las mejores ofertas 😊
+        </div>
+
+        <div class="box up-red">
+            <p>Aquí en el local encontrarás todos los productos que deseas.</p>
+        </div>
+
+        <div class="box up-yellow">
+            <p><strong>OFERTA ESPECIAL</strong><br>
+            1 par de medias<br>
+            1 par de guantes<br>
+            1 bóxer<br>
+            1 bufanda<br><br>
+            <strong>¡Todo por $15.000!</strong></p>
+        </div>
+    </div>
+
+    <div class="box goodbye">
+        <h2>¡Gracias por visitar MODA UNIVERSAL!</h2>
+        <p>Tu estilo, nuestra pasión. Estamos listos para ayudarte a encontrar las mejores prendas y ofertas para cada ocasión.</p>
+        <p>¡Te esperamos para que descubras todo lo que tenemos para vos!</p>
+        <a class="button" href="https://wa.me/543704789790" target="_blank">Comprar por WhatsApp</a>
+    </div>
+</div>
+</body>
+</html>
